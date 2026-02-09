@@ -1,0 +1,8 @@
+streamlit
+matplotlib
+seaborn
+fpdf
+urlextract
+pandas
+wordcloud
+emoji
